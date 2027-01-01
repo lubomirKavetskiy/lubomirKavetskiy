@@ -1,36 +1,53 @@
-## Hi, I'm Liubomyr 👋
+# Hi, I'm Liubomyr 👋
 
-Senior Frontend Engineer with 10+ years of experience
-building enterprise applications using React and TypeScript.
+**Senior Software Engineer (Frontend / Full-Stack)**
 
-### Professional Engineering Experience (2023-2026)
+React · TypeScript · Next.js · Node.js
 
-My work includes frontend development, code ownership, code reviews, architectural improvements, and collaboration across engineering teams.
+## About Me
 
-**GitHub contributions (2023–2026)**
+Senior Software Engineer with 10+ years of experience in IT,
+including 5+ years in senior engineering roles.
 
-The graphs below show historical GitHub contribution activity across private enterprise repositories.
+My main expertise is in frontend architecture, enterprise
+applications, technical leadership, and product engineering.
+I'm also expanding my full-stack development skills.
 
-### GitHub Contributions — 2026
+I enjoy taking technical ownership, solving complex problems,
+and building scalable, maintainable solutions.
 
-![2026 Contributions](https://raw.githubusercontent.com/lubomirKavetskiy/private-project-contributions/main/assets/12026.png)
+## Professional Highlights (2023–2026)
 
-### GitHub Contributions — 2025
+Over 3 years and 3 months working on a US-based enterprise platform:
 
-![2025 Contributions](https://raw.githubusercontent.com/lubomirKavetskiy/private-project-contributions/main/assets/12025.png)
+- Code Owner across 4 repositories
+- Approximately 2,500 pull request reviews
+- Approximately 500 authored pull requests
 
-### GitHub Contributions — 2024
+## Professional GitHub Activity (2023–2026)
 
-![2026 Contributions](https://raw.githubusercontent.com/lubomirKavetskiy/private-project-contributions/main/assets/12024.png)
+Historical GitHub contributions from my separate corporate
+account across private enterprise repositories.
 
-### GitHub Contributions — 2023
+![Professional GitHub Activity](./assets/github-contributions.png)
 
-![2026 Contributions](https://raw.githubusercontent.com/lubomirKavetskiy/private-project-contributions/main/assets/12023.png)
+## Technical Leadership
 
-### Core Expertise
+- Led a frontend team of 4 engineers
+- Technical refinement and architectural decisions
+- Mentoring, technical interviews, and onboarding
+- Cross-functional collaboration and product delivery
 
-- React, TypeScript, JavaScript
-- Frontend Architecture
-- Component Libraries & Design Systems
-- Code Ownership & Code Reviews
-- Technical Leadership & Cross-team Collaboration
+## Core Expertise
+
+- React, TypeScript, JavaScript, Next.js
+- Frontend Architecture & Design Systems
+- Full-Stack Development (Node.js — developing skills)
+- Technical Leadership & Code Ownership
+- Product Engineering
+- CI/CD & Automated Testing
+- AI-Assisted Development
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/liubomyr-kavetskyi/)
