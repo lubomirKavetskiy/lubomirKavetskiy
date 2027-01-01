@@ -16,20 +16,20 @@ I'm also expanding my full-stack development skills.
 I enjoy taking technical ownership, solving complex problems,
 and building scalable, maintainable solutions.
 
-## Professional Highlights (2023–2026)
+## Professional Highlights — Most Recent Role
 
-Over 3 years and 3 months working on a US-based enterprise platform:
+Sep 2023 – Dec 2026 | US-based enterprise platform
 
 - Code Owner across 4 repositories
 - Approximately 2,500 pull request reviews
 - Approximately 500 authored pull requests
 
-## Professional GitHub Activity (2023–2026)
+### GitHub Activity
 
-Historical GitHub contributions from my separate corporate
-account across private enterprise repositories.
+Historical contributions from my corporate GitHub account
+across private enterprise repositories.
 
-![Professional GitHub Activity](./github-contributions.png)
+![GitHub Activity](./github-contributions.png)
 
 ## Technical Leadership
 
