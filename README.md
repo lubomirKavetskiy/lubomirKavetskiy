@@ -29,7 +29,7 @@ Over 3 years and 3 months working on a US-based enterprise platform:
 Historical GitHub contributions from my separate corporate
 account across private enterprise repositories.
 
-![Professional GitHub Activity](./assets/github-contributions.png)
+![Professional GitHub Activity](./github-contributions.png)
 
 ## Technical Leadership
 
